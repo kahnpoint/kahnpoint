@@ -15,14 +15,14 @@
     { "label": "Typescript", "icon": "file-ts" },
     { "label": "Python", "icon": "file-py" },
     { "label": "SQL", "icon": "database" },
+    { "label": "MCUs", "icon": "cpu" },
     { "label": "React", "icon": "atom" },
     { "label": "SK-Learn", "icon": "chart-scatter" },
-    { "label": "MCUs", "icon": "cpu" },
-    { "label": "Pulumi", "icon": "stack" },
+    { "label": "Snowflake", "icon": "snowflake" },
     { "label": "K8S", "icon": "shipping-container" },
+    { "label": "Pulumi", "icon": "stack" },
     { "label": "OAuth", "icon": "shield" },
-    { "label": "Agents", "icon": "robot" },
-    { "label": "CI/CD", "icon": "git-merge" }
+    { "label": "AWS", "icon": "cloud" }
   ],
 
   "projects": [
@@ -90,7 +90,7 @@
       "dateStart": "2026-05",
       "dateEnd": "2026-08",
       "details": [
-        "Contributed towards making company data accessible to AI assistants",
+        "Built knowledge graph intake pipelines to make company data accessible to AI assistants",
         "Architected agent sandboxing, CI/CD, and IAM/RBAC infrastructure"
       ]
     },
