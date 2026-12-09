@@ -85,8 +85,9 @@
       "dateStart": "2026-05",
       "dateEnd": "2026-08",
       "details": [
-        "Built knowledge graph ELT pipelines to enable AI systems to query company data",
-        "Architected agent sandboxing, CI/CD, and IAM/RBAC infrastructure on GCP"
+        "Productionized knowledge graph ELT pipelines to enable AI systems to query company data",
+        "Built a real-time artifact viewer for agent-sandbox pods",
+        "Designed Pulumi IaC for CI/CD and IAM/RBAC on GKE"
       ]
     },
     {
@@ -102,7 +103,7 @@
       "dateStart": "2024-10",
       "dateEnd": "2025-11",
       "details": [
-        "Developed and deployed nondeterministic document intake and review pipelines on AWS",
+        "Developed and deployed nondeterministic LLM document intake and review pipelines on AWS",
         "Monitored and evolved the pipelines through feedback and eval suites on Databricks",
         "Managed both engineering workloads and client relationships"
       ]
@@ -123,7 +124,7 @@
       "dateStart": "2022-04",
       "dateEnd": "2022-08",
       "details": [
-        "Worked with internet-connected mechanical control systems",
+        "Calibrated internet-connected mechanical control systems",
         "Created internal data transformation and file conversion scripts"
       ]
     }

@@ -42,19 +42,21 @@ function dateRange(start: string, end?: string | null): string {
       <h1 class="text-4xl font-bold tracking-tight">
         {me.name.first} {me.name.last}
       </h1>
+      <div class="mt-2 flex items-center justify-center gap-1 text-sm">
+        <i class="ph-bold ph-map-pin" aria-hidden="true" />
+        <span>California</span>
+      </div>
       <div class="mt-1 flex justify-center gap-3 text-sm">
         <a href="mailto:adam@kahnpoint.com">adam@kahnpoint.com</a>
         <span class="opacity-40">•</span>
         <a href="https://kahnpoint.com">kahnpoint.com</a>
         <span class="opacity-40">•</span>
         <a href="https://www.linkedin.com/in/kahnpoint">linkedin.com/in/kahnpoint</a>
-        <span class="opacity-40">•</span>
-        <span>California</span>
       </div>
     </header>
 
-    <div class="mt-5 flex flex-col gap-6">
-      <section class="flex flex-col gap-3">
+    <div class="mt-6 flex flex-col gap-7">
+      <section class="flex flex-col gap-4">
         <SectionHeading title="Experience" />
 
         <div class="flex flex-col gap-5">
@@ -88,7 +90,7 @@ function dateRange(start: string, end?: string | null): string {
         </div>
       </section>
 
-      <section class="flex flex-col gap-3">
+      <section class="flex flex-col gap-4">
         <SectionHeading title="Education" />
 
         <div class="flex flex-col gap-4">
@@ -110,7 +112,7 @@ function dateRange(start: string, end?: string | null): string {
         </div>
       </section>
 
-      <section class="flex flex-col gap-3">
+      <section class="flex flex-col gap-4">
         <SectionHeading title="Skills" />
 
         <ul class="grid grid-cols-4 gap-x-4 gap-y-2">
@@ -171,6 +173,11 @@ function dateRange(start: string, end?: string | null): string {
     }
 
     /* Opacity puts text in its own layer, which moves it to the end of the PDF text stream. */
+    /* A positioned header paints last, so its text would come last in the PDF. */
+    header {
+      position: static !important;
+    }
+
     main .opacity-40 {
       opacity: 1 !important;
       color: #999 !important;
