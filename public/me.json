@@ -12,17 +12,17 @@
 
   "skills": [
     { "label": "Rust", "icon": "file-rs" },
-    { "label": "Typescript", "icon": "file-ts" },
+    { "label": "TypeScript", "icon": "file-ts" },
     { "label": "Python", "icon": "file-py" },
     { "label": "SQL", "icon": "database" },
     { "label": "MCUs", "icon": "cpu" },
     { "label": "React", "icon": "atom" },
-    { "label": "SK-Learn", "icon": "chart-scatter" },
+    { "label": "scikit-learn", "icon": "chart-scatter" },
     { "label": "Snowflake", "icon": "snowflake" },
-    { "label": "K8S", "icon": "shipping-container" },
+    { "label": "Kubernetes", "icon": "shipping-container" },
     { "label": "Pulumi", "icon": "stack" },
     { "label": "OAuth", "icon": "shield" },
-    { "label": "AWS", "icon": "cloud" }
+    { "label": "AWS/GCP", "icon": "cloud" }
   ],
 
   "projects": [
@@ -79,11 +79,6 @@
 
   "experience": [
     {
-      "company": "Career Break",
-      "dateStart": "2025-11",
-      "details": []
-    },
-    {
       "company": "Philogen",
       "companyUrl": "https://www.philogen.com/",
       "role": "Technical Consultant (Contract)",
@@ -91,8 +86,14 @@
       "dateEnd": "2026-08",
       "details": [
         "Built knowledge graph ELT pipelines to enable AI systems to query company data",
-        "Architected agent sandboxing, CI/CD, and IAM/RBAC infrastructure"
+        "Architected agent sandboxing, CI/CD, and IAM/RBAC infrastructure on GCP"
       ]
+    },
+    {
+      "company": "Career Break",
+      "dateStart": "2025-11",
+      "dateEnd": "2026-05",
+      "details": []
     },
     {
       "company": "8090 Solutions",
@@ -101,8 +102,8 @@
       "dateStart": "2024-10",
       "dateEnd": "2025-11",
       "details": [
-        "Developed and deployed nondeterministic document intake and review pipelines",
-        "Monitored and evolved the pipelines through feedback and eval suites",
+        "Developed and deployed nondeterministic document intake and review pipelines on AWS",
+        "Monitored and evolved the pipelines through feedback and eval suites on Databricks",
         "Managed both engineering workloads and client relationships"
       ]
     },

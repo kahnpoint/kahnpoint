@@ -47,33 +47,13 @@ function dateRange(start: string, end?: string | null): string {
         <span class="opacity-40">•</span>
         <a href="https://kahnpoint.com">kahnpoint.com</a>
         <span class="opacity-40">•</span>
+        <a href="https://www.linkedin.com/in/kahnpoint">linkedin.com/in/kahnpoint</a>
+        <span class="opacity-40">•</span>
         <span>California</span>
       </div>
     </header>
 
     <div class="mt-5 flex flex-col gap-6">
-      <section class="flex flex-col gap-3">
-        <SectionHeading title="Education" />
-
-        <div class="flex flex-col gap-4">
-          {me.education.map((item) => (
-            <div class="break-inside-avoid">
-              <div class="flex items-baseline justify-between gap-4">
-                <h3 class="text-base font-bold">{item.institution}</h3>
-                <span class="shrink-0 text-sm opacity-65">
-                  {dateRange(item.dateStart, item.dateEnd)}
-                </span>
-              </div>
-
-              <div class="flex items-baseline justify-between gap-4">
-                <span class="text-sm opacity-75">{item.degree}</span>
-                <span class="shrink-0 text-sm opacity-65">{item.score}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
       <section class="flex flex-col gap-3">
         <SectionHeading title="Experience" />
 
@@ -104,6 +84,28 @@ function dateRange(start: string, end?: string | null): string {
                 </ul>
               )}
             </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="flex flex-col gap-3">
+        <SectionHeading title="Education" />
+
+        <div class="flex flex-col gap-4">
+          {me.education.map((item) => (
+            <div class="break-inside-avoid">
+              <div class="flex items-baseline justify-between gap-4">
+                <h3 class="text-base font-bold">{item.institution}</h3>
+                <span class="shrink-0 text-sm opacity-65">
+                  {dateRange(item.dateStart, item.dateEnd)}
+                </span>
+              </div>
+
+              <div class="flex items-baseline justify-between gap-4">
+                <span class="text-sm opacity-75">{item.degree}</span>
+                <span class="shrink-0 text-sm opacity-65">{item.score}</span>
+              </div>
+            </div>
           ))}
         </div>
       </section>
@@ -166,6 +168,22 @@ function dateRange(start: string, end?: string | null): string {
 
     a {
       text-decoration: none !important;
+    }
+
+    /* Opacity puts text in its own layer, which moves it to the end of the PDF text stream. */
+    main .opacity-40 {
+      opacity: 1 !important;
+      color: #999 !important;
+    }
+
+    main .opacity-65 {
+      opacity: 1 !important;
+      color: #595959 !important;
+    }
+
+    main .opacity-75 {
+      opacity: 1 !important;
+      color: #404040 !important;
     }
 
     article {
