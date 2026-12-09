@@ -39,7 +39,7 @@ const schema = z.object({
     z.object({
       company: z.string(),
       companyUrl: z.url().optional(),
-      role: z.string(),
+      role: z.string().optional(),
       dateStart: z.string(),
       dateEnd: z.string().optional(),
       details: z.array(z.string()),

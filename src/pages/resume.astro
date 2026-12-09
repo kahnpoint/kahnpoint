@@ -46,6 +46,8 @@ function dateRange(start: string, end?: string | null): string {
         <a href="mailto:adam@kahnpoint.com">adam@kahnpoint.com</a>
         <span class="opacity-40">•</span>
         <a href="https://kahnpoint.com">kahnpoint.com</a>
+        <span class="opacity-40">•</span>
+        <span>California</span>
       </div>
     </header>
 
@@ -92,13 +94,15 @@ function dateRange(start: string, end?: string | null): string {
                 </span>
               </div>
 
-              <p class="text-sm opacity-75">{job.role}</p>
+              {job.role && <p class="text-sm opacity-75">{job.role}</p>}
 
-              <ul class="mt-1 list-disc space-y-1 pl-5 text-sm leading-snug">
-                {job.details.map((detail) => (
-                  <li>{detail}</li>
-                ))}
-              </ul>
+              {job.details.length > 0 && (
+                <ul class="mt-1 list-disc space-y-1 pl-5 text-sm leading-snug">
+                  {job.details.map((detail) => (
+                    <li>{detail}</li>
+                  ))}
+                </ul>
+              )}
             </article>
           ))}
         </div>

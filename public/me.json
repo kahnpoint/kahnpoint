@@ -76,9 +76,14 @@
 
   "experience": [
     {
+      "company": "Career Break",
+      "dateStart": "2025-11",
+      "details": []
+    },
+    {
       "company": "Philogen",
       "companyUrl": "https://www.philogen.com/",
-      "role": "Technical Consultant",
+      "role": "Technical Consultant (Contract)",
       "dateStart": "2026-05",
       "dateEnd": "2026-08",
       "details": [
