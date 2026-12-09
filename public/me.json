@@ -19,7 +19,10 @@
     { "label": "SK-Learn", "icon": "chart-scatter" },
     { "label": "MCUs", "icon": "cpu" },
     { "label": "Pulumi", "icon": "stack" },
-    { "label": "K8S", "icon": "shipping-container" }
+    { "label": "K8S", "icon": "shipping-container" },
+    { "label": "OAuth", "icon": "shield" },
+    { "label": "Agents", "icon": "robot" },
+    { "label": "CI/CD", "icon": "git-merge" }
   ],
 
   "projects": [
