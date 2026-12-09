@@ -90,7 +90,7 @@
       "dateStart": "2026-05",
       "dateEnd": "2026-08",
       "details": [
-        "Built knowledge graph intake pipelines to make company data accessible to AI assistants",
+        "Built knowledge graph ELT pipelines to enable AI systems to query company data",
         "Architected agent sandboxing, CI/CD, and IAM/RBAC infrastructure"
       ]
     },
