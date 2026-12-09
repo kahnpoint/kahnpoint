@@ -14,7 +14,7 @@
     { "label": "Rust", "icon": "file-rs" },
     { "label": "Typescript", "icon": "file-ts" },
     { "label": "Python", "icon": "file-py" },
-    { "label": "Libp2p", "icon": "graph" },
+    { "label": "SQL", "icon": "database" },
     { "label": "React", "icon": "atom" },
     { "label": "SK-Learn", "icon": "chart-scatter" },
     { "label": "MCUs", "icon": "cpu" },
