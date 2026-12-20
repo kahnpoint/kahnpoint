@@ -7,7 +7,8 @@
   "bio": "",
 
   "stats": [
-    { "label": "California", "icon": "map-pin" }
+    { "label": "California", "icon": "map-pin" },
+    { "label": "Human", "icon": "dna" }
   ],
 
   "skills": [
